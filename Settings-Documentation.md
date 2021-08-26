@@ -23,10 +23,7 @@
     *( I didn't want to clutter the settings menu any more than it already is )*
 
 
-## ArrowTweaks, BoltTweaks, & ThrowableTweaks
-- **enabled** *( boolean )*
-  - When true, the settings in the corresponding section will be applied to projectiles that match that section's matchlist.
-     
+## ProjectileTweaks
 - ### **Stats**
 
   - **Speed** *( float )*
