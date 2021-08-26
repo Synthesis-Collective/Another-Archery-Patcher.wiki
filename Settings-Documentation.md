@@ -1,6 +1,7 @@
 # Settings Documentation
 
 ## GameSettings
+Type: Object
 
 - **DisableAutoaim** *( boolean )*
   - When true, the patcher will set all of the game settings that control auto-aim to 0.
