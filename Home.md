@@ -7,6 +7,7 @@ Well, lucky for you Another Archery Patcher allows you to customize ( nearly ) e
 Changing the settings is easy, especially if you use the Git Repo version, as it will automatically create a settings menu accessible through the Synthesis UI.
 
 Settings documentation can be found on this page, by clicking the "Settings Documentation" page on the sidebar ----->
+
 If you use the External version, or if you just hate GUIs, you can access the "settings.json" file located at:
 
 `<Path to Synthesis Directory>/Data/Another Archery Patcher/settings.json`
