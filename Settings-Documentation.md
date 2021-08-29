@@ -1,6 +1,6 @@
 # Settings Documentation
 
-## GameSettings
+## GameSettings *( Object )*
 Type: Object
 
 - **DisableAutoaim** *( boolean )*
@@ -10,7 +10,7 @@ Type: Object
   - When true, the patcher will apply the NPC "Ninja Dodge" fix.
 
 
-## MiscTweaks
+## MiscTweaks *( Object )*
 
 - **DisableSupersonic** *( boolean )*
   - When true, the patcher will remove the "Supersonic" flag from all projectiles it modifies. The Supersonic flag removes sound effects from in-flight projectiles, and does not have any influence on NPC detection.
@@ -25,7 +25,7 @@ Type: Object
   - This option is experimental! Adds a flag to all projectiles that disables combat auto-aim.
 
 
-## ProjectileTweaks *( Array )*
+## ProjectileTweaks *( Object Array )*
 Each element of this array represents one projectile category.
 
 - **Priority** *( integer )*
@@ -54,18 +54,22 @@ Each element of this array represents one projectile category.
       - VeryLoud
 
 
-## Blacklist
+## Blacklist *( FormLink Array )*
+Allows blacklisting certain projectiles that the patcher should not modify.
 
-- **enabled** *( boolean )*
-  - When true, does not allow any changes to projectiles that appear in the blacklist. Disabling this disables the blacklist.
 
-- **Record** *( FormLink array )*
-  - This setting is intended for users of the Synthesis Settings UI, and I don't recommend changing anything here through the JSON file.
+## FunTweaks *( Object )*
+  - **Enabled** *( boolean )*
+    - When false (unchecked), none of the settings in this section have any effect.
 
-- **matchlist** *( string array )*
-  - This setting allows you to specify any number of Editor IDs and/or Form IDs that should not be modified by the patcher.
-  - Entries are **case insensitive**.
-  - Allows both Form IDs and Editor IDs.
+  - **FlagAllHitscan** *( boolean )*
+    - When true, adds the *Hitscan* flag to all non-blacklisted projectiles.
+
+  - **FlagAllExplosive** *( boolean )*
+    - When true, adds the *Explosive* flag to all non-blacklisted projectiles.
+
+  - **FlagAllPinLimbs** *( boolean )*
+    - When true, adds the *Pins Limb* flag to all non-blacklisted projectiles.
 
 
 ## Other
