@@ -20,29 +20,38 @@ Type: Object
   
 - **PatchTraps** *( boolean )*
   - When true, the patcher will also modify the physics of trap projectiles such as the dart trap found in nordic ruins, and the ballista trap found in dwemer ruins.
-  - As of version 1.2 these values are not able to be modified by the user, however I can easily add this feature if someone requests it.
-    *( I didn't want to clutter the settings menu any more than it already is )*
+
+- **FlagAllDisableCombatAutoAim** *( boolean )*
+  - This option is experimental! Adds a flag to all projectiles that disables combat auto-aim.
 
 
-## ProjectileTweaks
-- ### **Stats**
+## ProjectileTweaks *( Array )*
+Each element of this array represents one projectile category.
 
-  - **Speed** *( float )*
-     - This controls the speed of all projectiles in the section.
+- **Priority** *( integer )*
+   - The priority level for this category. 
+   - The highest-priority applicable category is used.
 
-  - **Gravity** *( float )*
-     - This controls the gravity of all projectiles in the section.
+- **MatchList** *( string array )*
+   - For a category to be considered applicable for a given record, this list must contain at least one word found in that records Editor ID.
+   - Leaving this empty will make this category applicable to all records.
 
-  - **ImpactForce** *( float )*
-     - This controls the impact force of all projectiles in the section. Impact Force is the amount of force imparted into whatever objects the arrow collides with.
+- **Speed** *( float )*
+   - This controls the speed of all projectiles in the section.
 
-  - **SoundLevel** *( enum - ( "Silent", "Normal", "Loud", "VeryLoud" ) )*
-     - This controls the amount of noise that all projectiles in this section produce while in-flight. This determines whether an NPC will notice a projectile fly past them, but does not change the amount of noise produced by impacts, or firing loud weapons such as crossbows.
+- **Gravity** *( float )*
+   - This controls the gravity of all projectiles in the section.
 
-- **matchlist** *( string array )*
-  - The list of common names used to identify projectiles of this type. Bethesda decided to mark all physical projectiles as having the type "Arrow", and as such this list is needed for the patcher to differentiate between Arrows, Bolts, and other projectile types such as throwable spears & bombs.
-  - Please note that removing default entries from a projectile type's matchlist will likely break that section.
-  - **Be very careful when changing values here!**
+- **ImpactForce** *( float )*
+   - This controls the impact force of all projectiles in the section. Impact Force is the amount of force imparted into whatever objects the arrow collides with.
+
+- **SoundLevel** *( enum )*
+   - This controls the amount of noise that all projectiles in this section produce while in-flight. This determines whether an NPC will notice a projectile fly past them, but does not change the amount of noise produced by impacts, or firing loud weapons such as crossbows.
+   - Possible values are:
+      - Silent
+      - Normal
+      - Loud
+      - VeryLoud
 
 
 ## Blacklist
