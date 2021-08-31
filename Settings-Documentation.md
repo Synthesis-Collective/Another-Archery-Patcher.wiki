@@ -9,6 +9,20 @@ Type: Object
 - **DisableNpcDodge** *( boolean )*
   - When true, the patcher will apply the NPC "Ninja Dodge" fix.
 
+- **MaxAttachedArrows** *( integer )*
+  - The maximum number of projectiles that can be stuck into an actor at the same time.
+  - Most users should be able to handle very high numbers here, if you want to make some pin-cushions.
+  - Minimum value is 0.
+  - *Vanilla: 3*
+
+- **FullDrawArrowSpeedMult** *( float )*
+  - The speed multiplier applied to arrows shot from a fully drawn bow.
+  - *Vanilla: 1*
+
+- **ArrowRecoveryChance** *( integer )*
+  - The percentage chance of a projectile being recoverable from an actor's inventory.
+  - Minimum value is 0, maximum value is 100.
+  - *Vanilla: 33*
 
 ## MiscTweaks *( Object )*
 
