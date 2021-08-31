@@ -95,7 +95,10 @@
   ],
   "GameSettings": {
     "DisableAutoaim": true,
-    "DisableNpcDodge": true
+    "DisableNpcDodge": true,
+    "MaxAttachedArrows": 3,
+    "FullDrawArrowSpeedMult": 1,
+    "ArrowRecoveryChance": 33
   },
   "MiscTweaks": {
     "DisableSupersonic": true,
@@ -111,7 +114,6 @@
     "FlagAllHitscan": false,
     "FlagAllExplosive": false,
     "FlagAllPinLimbs": false
-  },
-  "verbose-log": true
+  }
 }
 ```
