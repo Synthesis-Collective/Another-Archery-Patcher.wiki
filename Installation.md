@@ -4,7 +4,7 @@ Note: You do not need the main file to use the patcher available through the Syn
 1.  Launch Synthesis and click the ***Git Repository*** icon in the top-left corner.  
 
 2.  (Optional) Configure the patcher in the settings tab.  
-    *Settings Documentation:* https://github.com/Synthesis-Collective/Another-Archery-Patcher/wiki/Settings-Documentation  
+    *See the "Settings Documentation" tab on the sidebar*  
 
 3.  Click the ***Run*** button below the active patcher list.  
 
