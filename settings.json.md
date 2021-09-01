@@ -1,4 +1,4 @@
-***Click the clipboard icon to copy this file.***
+**This is the default `settings.json` file as of Version 3.X.X**
 ```json
 {
   "ProjectileCategories": [
