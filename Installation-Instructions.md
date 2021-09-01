@@ -1,4 +1,4 @@
-# Git Repository Installation  
+# Git Repository Version
 
 1.  Launch Synthesis and click the ***Git Repository*** icon in the top-left corner.  
     ![](https://i.imgur.com/6ko5sQW.png)
@@ -20,7 +20,7 @@
     ![](https://i.imgur.com/v6J3qrc.png)
 
 
-# External Patcher Installation  
+# External Patcher Version
 *Note: You won't get update notifications or be able to use the Settings menu with the external version.*  
 *You can still access the settings by editing this file: `Synthesis/Data/Another-Archery-Patcher/settings.json`*  
 *If the settings file doesn't exist, you can run the patcher to generate it, or copy the default file from the **settings.json** tab on the sidebar of this page.*
