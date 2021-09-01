@@ -1,3 +1,4 @@
+***Click the clipboard icon to copy this file.***
 ```json
 {
   "ProjectileCategories": [
