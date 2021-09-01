@@ -132,34 +132,42 @@ Type: *array*
 &nbsp;&nbsp;&nbsp;&nbsp;***Note: When editing the `settings.json` file directly, be mindful of commas!***  
 &nbsp;&nbsp;&nbsp;&nbsp;***All elements except for the last one before the closing bracket must have a comma suffix!***
 
-- object  
-  A container for other variables.  
-  Synthesis uses objects to represent sections in the settings menu.  
-  Objects ***must contain all variables in a section, even if those variables are empty.***  
-  Most of the arrays used in the settings file contain objects.  
-
 - string  
-  This is a sequential list of characters stored in an array, also known as ***words***.  
+  A sequential list of characters internally stored in an array, also known as ***words***.  
+  Strings must be enclosed by quotation marks.  
   Can contain any valid unicode character.  
+  Ex: `"Hello World!"`  
+  *Note: Due to enums and strings appearing very similar, check the settings reference before changing these values.*
+
+- enum  
+  An enum, or enumerator, can only have a pre-defined set of possible values, each represented by a word.  
+  You can think of it like a drop-down menu with preset options.  
+  Enum values are case-sensitive, must be surrounded by quotes, and cannot contain spaces.  
+  Ex: `"Silent"`, `"Normal"`, `"Loud"`, `"VeryLoud"`  
+  *Note: Due to enums and strings appearing very similar, check the settings reference before changing these values.*
 
 - integer  
   A positive or negative number that *cannot* contain decimal values.  
   Ex: `-2`, `-1`, `0`, `1`, `2`  
-
-- enum  
-  An enum, or enumerator, is a pre-defined set of integer values represented by a word.  
-  You can think of it like a drop-down menu with preset options.  
-  Enum values are case-sensitive, must be surrounded by quotes, and cannot contain spaces.  
 
 - float  
   A positive or negative number that *can* contain decimal values.  
   Ex: `-1.5`, `-0.5`, `0.0`, `0.5`, `1.5`
 
 - boolean  
-  A boolean can be either ***true*** or ***false***.  
+  A boolean is a very simple variable type that can only have one of two values.  
   You can think of them as a single bit value in binary, either a 1 (true) or a 0 (false). (Despite them using a byte of memory)  
+  Ex: `true`, `false`
+
+- object  
+  A container for other variables.  
+  Synthesis uses objects to represent sections in the settings menu.  
+  Objects ***must contain all variables in a section, even if those variables are empty.***  
+  Most of the arrays used in the settings file contain objects.  
+  Objects must be enclosed by brackets, ex: `{ ... }`
 
 - array  
-  An array is a list of variables of arbitrary length.  
-  An array can only hold one type of variable.  
+  An array is a list of values of arbitrary length.  
+  An array can only hold one *variable type*.
   You can add or remove elements freely, but be mindful of commas!  
+  Arrays must be enclosed by square brackets, ex: `[ ... ]`
