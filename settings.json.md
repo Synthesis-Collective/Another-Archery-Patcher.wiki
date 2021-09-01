@@ -1,55 +1,73 @@
 ```json
 {
-  "ProjectileTweaks": [
+  "ProjectileCategories": [
     {
       "Identifier": "Default",
+      "Priority": 0,
       "Speed": 5000.0,
       "Gravity": 0.34,
       "ImpactForce": 0.44,
       "SoundLevel": "Silent",
-      "Priority": 0,
+      "Flags": [],
       "MatchList": []
     },
     {
       "Identifier": "Arrows",
+      "Priority": 1,
       "Speed": 5000.0,
       "Gravity": 0.34,
       "ImpactForce": 0.44,
       "SoundLevel": "Silent",
-      "Priority": 1,
+      "Flags": [],
       "MatchList": [
         "Arrow"
       ]
     },
     {
+      "Identifier": "Bloodcursed Arrows",
+      "Priority": 2,
+      "Speed": 5000.0,
+      "Gravity": 0.0,
+      "ImpactForce": 0.44,
+      "SoundLevel": "Silent",
+      "Flags": [],
+      "MatchList": [
+        "DCL1ArrowElvenBloodProjectile",
+        "DLC1AurielsBloodDippedProjectile"
+      ]
+    },
+    {
       "Identifier": "Bolts",
+      "Priority": 1,
       "Speed": 5900.0,
       "Gravity": 0.34,
       "ImpactForce": 0.64,
       "SoundLevel": "Normal",
-      "Priority": 1,
+      "Flags": [],
       "MatchList": [
         "Bolt"
       ]
     },
     {
       "Identifier": "Explosive Bolts",
+      "Priority": 1,
       "Speed": 5900.0,
       "Gravity": 0.34,
       "ImpactForce": 2.0,
       "SoundLevel": "Loud",
-      "Priority": 1,
+      "Flags": [],
       "MatchList": [
         "Bolt"
       ]
     },
     {
       "Identifier": "Spears",
+      "Priority": 1,
       "Speed": 2800.0,
       "Gravity": 0.13,
       "ImpactForce": 1.1,
       "SoundLevel": "Silent",
-      "Priority": 1,
+      "Flags": [],
       "MatchList": [
         "Riekling",
         "SSM",
@@ -58,60 +76,58 @@
     },
     {
       "Identifier": "Dart Traps",
+      "Priority": 2,
       "Speed": 2000.0,
       "Gravity": 0.07,
       "ImpactForce": 0.2,
       "SoundLevel": "Normal",
-      "Priority": 2,
+      "Flags": [
+        {
+          "Flag": "DisableCombatAimCorrection",
+          "State": "Remove"
+        }
+      ],
       "MatchList": [
         "TrapDart"
       ]
     },
     {
       "Identifier": "Ballista Traps",
+      "Priority": 3,
       "Speed": 6200.0,
       "Gravity": 0.69,
       "ImpactForce": 75.0,
       "SoundLevel": "VeryLoud",
-      "Priority": 3,
+      "Flags": [
+        {
+          "Flag": "DisableCombatAimCorrection",
+          "State": "Remove"
+        }
+      ],
       "MatchList": [
         "TrapDweBallista"
       ]
+    }
+  ],
+  "GlobalFlagTweaks": [
+    {
+      "Flag": "Supersonic",
+      "State": "Remove"
     },
     {
-      "Identifier": "Bloodcursed Arrows",
-      "Speed": 5000.0,
-      "Gravity": 0.0,
-      "ImpactForce": 0.44,
-      "SoundLevel": "Silent",
-      "Priority": 2,
-      "MatchList": [
-        "DCL1ArrowElvenBloodProjectile",
-        "DLC1AurielsBloodDippedProjectile"
-      ]
+      "Flag": "DisableCombatAimCorrection",
+      "State": "Add"
     }
   ],
   "GameSettings": {
     "DisableAutoaim": true,
     "DisableNpcDodge": true,
-    "MaxAttachedArrows": 3,
-    "FullDrawArrowSpeedMult": 1,
+    "MaxAttachedArrows": 8,
+    "FullDrawArrowSpeedMult": 1.0,
     "ArrowRecoveryChance": 33
-  },
-  "MiscTweaks": {
-    "DisableSupersonic": true,
-    "DisableGravityBloodcursed": true,
-    "PatchTraps": true,
-    "FlagAllDisableCombatAutoAim": false
   },
   "Blacklist": [
     "105EE6:Skyrim.esm"
-  ],
-  "FunTweaks": {
-    "Enabled": false,
-    "FlagAllHitscan": false,
-    "FlagAllExplosive": false,
-    "FlagAllPinLimbs": false
-  }
+  ]
 }
 ```
