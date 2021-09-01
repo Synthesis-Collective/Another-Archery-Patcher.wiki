@@ -132,8 +132,21 @@ Type: *array*
 &nbsp;&nbsp;&nbsp;&nbsp;***Note: When editing the `settings.json` file directly, be mindful of commas!***  
 &nbsp;&nbsp;&nbsp;&nbsp;***All elements except for the last one before the closing bracket must have a comma suffix!***
 
+- integer  
+  A positive or negative number that *cannot* contain decimal values.  
+  Ex: `-2`, `-1`, `0`, `1`, `2`  
+
+- float  
+  A positive or negative number that contains decimal values.  
+  Ex: `-2.0`, `-0.5`, `0.0`, `0.5`, `2.0`
+
+- boolean  
+  A boolean is a very simple variable type that can only have one of two values.  
+  You can think of them as a single bit value in binary, either a 1 (true) or a 0 (false). (Despite them using a byte of memory)  
+  Ex: `true`, `false`
+
 - string  
-  A sequential list of characters internally stored in an array, also known as ***words***.  
+  A sequential list of characters internally stored in an array, also known as ***string of characters***, or ***words***.  
   Strings must be enclosed by quotation marks.  
   Can contain any valid unicode character.  
   Ex: `"Hello World!"`  
@@ -145,19 +158,6 @@ Type: *array*
   Enum values are case-sensitive, must be surrounded by quotes, and cannot contain spaces.  
   Ex: `"Silent"`, `"Normal"`, `"Loud"`, `"VeryLoud"`  
   *Note: Due to enums and strings appearing very similar, check the settings reference before changing these values.*
-
-- integer  
-  A positive or negative number that *cannot* contain decimal values.  
-  Ex: `-2`, `-1`, `0`, `1`, `2`  
-
-- float  
-  A positive or negative number that *can* contain decimal values.  
-  Ex: `-1.5`, `-0.5`, `0.0`, `0.5`, `1.5`
-
-- boolean  
-  A boolean is a very simple variable type that can only have one of two values.  
-  You can think of them as a single bit value in binary, either a 1 (true) or a 0 (false). (Despite them using a byte of memory)  
-  Ex: `true`, `false`
 
 - object  
   A container for other variables.  
