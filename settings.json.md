@@ -1,5 +1,3 @@
-## This is the default `settings.json` file:
-
 ```json
 {
   "ProjectileTweaks": [
