@@ -1,3 +1,4 @@
+# Version 3
 **This is the default `settings.json` file as of Version 3.X.X**
 ```json
 {
