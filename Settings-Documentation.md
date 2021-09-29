@@ -77,7 +77,7 @@
     As long as at least one word in this list appears in a projectiles editor ID, this category is considered applicable,  
     with one exception; ***Leaving this empty will make this category applicable to ALL records.***  
   
-    The vanilla game *generally* uses this naming scheme: `<Quest/DLC><Type><Material>Projectile`, ex. `ArrowIronProjectile`, `MQ101ArrowSteelProjectile`  
+    The vanilla game *generally* uses this naming scheme: `[Quest/DLC]<Type><Material>Projectile`, ex. `ArrowIronProjectile`, `MQ101ArrowSteelProjectile`  
     However, there are outliers to this format, and any projectiles added by mods may or may not follow this naming scheme.  
 
 
