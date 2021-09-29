@@ -2,31 +2,39 @@
 &nbsp;&nbsp;&nbsp;&nbsp;These are the settings available through the Synthesis GUI or the JSON file located at:  
 &nbsp;&nbsp;&nbsp;&nbsp;*\<Synthesis Installation Directory\>*`/Data/Another-Archery-Patcher/settings.json`  
 &nbsp;&nbsp;&nbsp;&nbsp;If you don't know how JSON files work, or are confused about variable types, see the **Variable Type Reference** at the bottom of this page.  
+
+
 ## Projectile Categories  
-Type: *array*  - *object*  
+*Type: array*  
+*of type: object*   
 &nbsp;&nbsp;&nbsp;&nbsp;This is a list of stat groups that are applied to similarly-named projectiles, as determined by the ***MatchList***.  
 &nbsp;&nbsp;&nbsp;&nbsp;Each element of this array represents one projectile category, with their own separate values.  
 
-
-- **Identifier**  - *string*  
+- **Identifier**  
+  *Type: string*  
     A name that identifies this category to the user.  
     This is not used by the patcher, but is included in logs to help you determine which category was chosen for a projectile.  
 
-- **Priority**  - *integer*  
+- **Priority**  
+  *Type: integer*  
     The priority level for this category.  
     The highest-priority applicable category is used.  
 
-- **Speed**  - *float*  
+- **Speed**  
+  *Type: float*  
     This controls the speed of all projectiles in the section.  
 
-- **Gravity**  - *float*  
+- **Gravity**  
+  *Type: float*  
     This controls the gravity of all projectiles in the section.  
 
-- **ImpactForce**  - *float*  
+- **ImpactForce**  
+  *Type: float*  
     This controls the impact force of projectiles in this section.  
     Impact Force is the amount of force imparted into whatever objects or actors the arrow collides with.
 
-- **SoundLevel**  - *enum*  
+- **SoundLevel**  
+  *Type: enum*  
     This controls the amount of detectable noise that all projectiles in this section produce while in-flight, which determines whether an NPC will notice a projectile fly past them.  
     Does not modify the noise created by impacts, or the noise of firing loud weapons such as crossbows.  
     Possible values for ***SoundLevel*** are:
@@ -35,9 +43,12 @@ Type: *array*  - *object*
     - Loud
     - VeryLoud  
 
-- **Flags**  - *array*  - *object*  
+- **Flags**  
+  *Type: array*  
+  *of type: object*  
     This list is the exact same type as the **Global Flag Tweaks** list, but flags specified here always take priority.  
-  - **Flag**  - *enum*  
+  - **Flag**  
+  *Type: enum*  
       This is the projectile flag to add/remove from records in this section.  
       Possible values for ***Flag*** are:
       - Hitscan
@@ -51,14 +62,17 @@ Type: *array*  - *object*
       - PassThroughSmallTransparent
       - DisableCombatAimCorrection
       - Rotation
-  - **State**  - *enum*  
+  - **State**  
+  *Type: enum*  
       This determines whether the flag should be added or removed from records in this section.  
       Possible values for ***State*** are:
       - Add
       - Remove
       
 
-- **MatchList**  - *array*  - *string*  
+- **MatchList**  
+  *Type: array*  
+  *of type: string*  
     Also known as **common names**, this is a list of words that appear in the **Editor ID** of projectile records.  
     As long as at least one word in this list appears in a projectiles editor ID, this category is considered applicable,  
     with one exception; ***Leaving this empty will make this category applicable to ALL records.***  
@@ -68,12 +82,14 @@ Type: *array*  - *object*
 
 
 ## Global Flag Tweaks
-Type: *array*  - *object*  
+  *Type: array*  
+  *of type: object*  
 &nbsp;&nbsp;&nbsp;&nbsp;This is a list of projectile flags that are applied to *all* projectiles modified by the patcher.  
 &nbsp;&nbsp;&nbsp;&nbsp;***This list is applied to all projectiles, but can be overridden on a per-category basis. See Projectile Categories -> Flags***  
 &nbsp;&nbsp;&nbsp;&nbsp;To remove a flag entry in the settings menu, click the background of an entry to select it, then click the `x` icon at the top.
 
-  - **Flag**  - *enum*  
+  - **Flag**  
+  *Type: enum*  
       This is the projectile flag to add/remove from all records.  
       Possible values for ***Flag*** are:
       - Hitscan
@@ -87,7 +103,8 @@ Type: *array*  - *object*
       - PassThroughSmallTransparent
       - DisableCombatAimCorrection
       - Rotation
-  - **State**  - *enum*  
+  - **State**  
+  *Type: enum*  
       This determines whether the flag should be added or removed from all records.  
       Possible values for ***State*** are:
       - Add
@@ -97,29 +114,35 @@ Type: *array*  - *object*
 Type: *object*  
 &nbsp;&nbsp;&nbsp;&nbsp;These are settings that modify archery-related game settings.  
 
-- **Disable Auto-Aim**  - *boolean*  
+- **Disable Auto-Aim**  
+  *Type: boolean*  
     When checked / true, sets all auto-aim-related Game Settings to 0.  
 
-- **Fix Ninja-Dodge**  - *boolean*  
+- **Fix Ninja-Dodge**  
+  *Type: boolean*  
     When checked / true, sets the fCombatDodgeChance for NPCs to 0.  
     This may conflict with non-script-based dodge mods.  
 
-- **Max Attached Arrows**  - *integer*  
+- **Max Attached Arrows**  
+  *Type: integer*  
     This changes the maximum number of arrows/bolts that can be shot into the same actor before the previous projectiles start disappearing.  
     Does not impact performance unless you're trying to make pin cushions.  
     Vanilla defaults to 3, the patcher defaults to 8.  
 
-- **Fully Drawn Speed Mult**  - *float*  
+- **Fully Drawn Speed Mult**  
+  *Type: float*  
     Speed multiplier applied to arrows shot from a fully drawn bow.  
     Defaults to 1.0  
 
-- **Recovery Chance**  - *integer*  
+- **Recovery Chance**  
+  *Type: integer*  
     The percentage chance that an arrow/bolt will appear in an actors inventory after shooting them.  
     Defaults to 33  
 
 
 ## Blacklist  
-Type: *array*  
+  *Type: array*  
+  *of type: FormLink*  
 &nbsp;&nbsp;&nbsp;&nbsp;Allows blacklisting certain projectiles that the patcher should not modify.  
 &nbsp;&nbsp;&nbsp;&nbsp;These can be added interactively through the GUI by searching for the **Editor ID** of a projectile.  
 &nbsp;&nbsp;&nbsp;&nbsp;In the `settings.json` file, entries must follow this format: "`Form ID`:`Plugin Name`", ex. `"105EE6:Skyrim.esm"`  
