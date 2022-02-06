@@ -22,14 +22,7 @@ The starting trajectory of all arrows & bolts in the game is controlled by the f
 
  2. __Tilt Angle__  
     - This is the angle relative to the crosshair that projectiles begin their flight at.  
-    - This is controlled by `Skyrim.ini`.  
-      I recommend changing the following lines _(add them if they are missing)_ in `Skyrim.ini` and/or `SkyrimCustom.ini`:  
-```ini
-[Combat]
-f1PArrowTiltUpAngle=0.2
-f1PboltTiltUpAngle=0.2
-f3PArrowTiltUpAngle=0.7
-```
+    - This is controlled by the game INI files. See [here](https://github.com/Synthesis-Collective/Another-Archery-Patcher/wiki/Home/_edit#tilt-angle) for more information, and recommended settings.
 
  3. __Projectile Speed__  
     - The higher the projectile's speed, the flatter & longer its trajectory.  
@@ -40,10 +33,7 @@ f3PArrowTiltUpAngle=0.7
     - Gravity is a constant that causes the projectile to drop.  
       On Earth, this is approximately `9.807 m/s²`, while on Nirn it is approximately `11.07 m/s²`.  _([source](https://elderscrolls.fandom.com/f/p/2909062245163992978))_  
 
- 5. __Projectile Maximum Range__
-    - The game engine imposes a limit on how far a projectile can fly while still checking if it has impacted something.  
-    - If a projectile exceeds this limit, it will pass through anything it comes into contact with.  
-    - This is controlled by the `fVisibleNavmeshMoveDist` Game Setting.
+The interactions between these factors produces the final in-game trajectory.
 
 ## Auto-Aim
 Everyone's least favourite "convenience" feature can also affect the trajectory of a projectile, causing arrows to begin their path on a collision course with nearby enemies instead of where you were actually aiming.  
@@ -90,3 +80,7 @@ fMagnetismStrafeHeadingMult=0.0
 fMagnetismLookingMult=0.0
 ```
   
+## Range
+- The game engine imposes a limit on how far a projectile can fly while still checking if it has impacted something.  
+- If a projectile exceeds this limit, it will pass through anything it comes into contact with.  
+- This is controlled by the `fVisibleNavmeshMoveDist` Game Setting.
