@@ -1,26 +1,29 @@
-## Introduction
+# Introduction
 So you want to customize your archery physics, but don't want the hassle of patching every single projectile record in the entire game + all mods?
 Well, lucky for you Another Archery Patcher allows you to customize ( nearly ) every setting it uses!
 
 
-## How to Access & Change Settings
-Changing the settings is easy, especially if you use the Git Repo version, as it will automatically create a settings menu accessible through the Synthesis UI.
+# How to Access & Change Settings
+If you're using the repository version, you can access the settings menu through the Synthesis application:  
+![](https://i.imgur.com/UjZgiJV.png)  
+Settings documentation can be found [here](https://github.com/Synthesis-Collective/Another-Archery-Patcher/wiki/Settings-Documentation).
 
-Settings documentation can be found on this page, by clicking the "Settings Documentation" page on the sidebar
+If you're using the external version, or if you prefer editing the `.json` file directly, you can find it here:  
+`<SYNTHESIS_PATH>/Data/Another Archery Patcher/settings.json`
 
-If you use the External version, or if you just hate GUIs, you can access the "settings.json" file located at:
 
-`<Path to Synthesis Directory>/Data/Another-Archery-Patcher/settings.json`
+# Projectile Physics
+![](https://i.imgur.com/49AVvYf.png)  
 
-## What affects the trajectory of a projectile?
+The starting trajectory of all arrows & bolts in the game is controlled by the following factors:
+ 1. __Draw Weight__
+    - Draw weight _(and speed)_ corresponds to the weight of the bow visible in the inventory screen.
+    - Heavy bows take longer to pull back fully, but will fire arrows at much higher initial speeds than light bows, causing arrows to follow a flatter, longer trajectory.
 
-Projectile physics in Skyrim are controlled by 3 main factors:
-
-1. **The draw speed (weight) of the bow** used to fire the projectile.
-	- The heavier the bow, the flatter the trajectory of the arrow.
-
-2. **The starting trajectory of the projectile**, controlled by the following settings found in `Skyrim.ini` or `SkyrimCustom.ini`:
-
+ 2. __Tilt Angle__  
+    - This is the angle relative to the crosshair that projectiles begin their flight at.  
+    - This is controlled by `Skyrim.ini`.  
+      I recommend changing the following lines _(add them if they are missing)_ in `Skyrim.ini` and/or `SkyrimCustom.ini`:  
 ```ini
 [Combat]
 f1PArrowTiltUpAngle=0.2
@@ -28,15 +31,62 @@ f1PboltTiltUpAngle=0.2
 f3PArrowTiltUpAngle=0.7
 ```
 
-3. **The Projectile**. Somewhat obviously, a projectiles trajectory is mainly controlled by the projectile being fired; specifically, the Speed & Gravity values.
+ 3. __Projectile Speed__  
+    - The higher the projectile's speed, the flatter & longer its trajectory.  
+    - This is combined with the draw weight of the bow to get the actual speed value.
+    
+ 4. __Projectile Gravity__
+    - The higher the projectile's gravity, the curvier & shorter its trajectory.
+    - Gravity is a constant that causes the projectile to drop.  
+      On Earth, this is approximately `9.807 m/s²`, while on Nirn it is approximately `11.07 m/s²`.  _([source](https://elderscrolls.fandom.com/f/p/2909062245163992978))_  
 
-	- The higher a projectile's **Speed** value, the faster it flies towards its target.
-	  - A high speed value will flatten the arc of a projectile, as it spends less time in the air being affected by gravity.
+ 5. __Projectile Maximum Range__
+    - The game engine imposes a limit on how far a projectile can fly while still checking if it has impacted something.  
+    - If a projectile exceeds this limit, it will pass through anything it comes into contact with.  
+    - This is controlled by the `fVisibleNavmeshMoveDist` Game Setting.
 
-	- The higher a projectile's **Gravity** value, the more gravity drags it downwards as it flies.
-	  - A high gravity value will curve the arc of a projectile downwards.
+## Auto-Aim
+Everyone's least favourite "convenience" feature can also affect the trajectory of a projectile, causing arrows to begin their path on a collision course with nearby enemies instead of where you were actually aiming.  
+_("Collision course" is relative here, the game engine gets confused by moving targets & modified physics resulting in consistent missed shots.)_
 
-  - A projectile with a speed value of 7200 & gravity value of 0.7 will drop *less* than a projectile with a speed value of 3600 & gravity value of 0.35
-    - The faster an arrow travels, the less time it spends being dragged down by gravity.
+You can disable auto-aim with this setting:  
+![](https://i.imgur.com/1ZVXhXe.png)  
 
-  - The interaction between these values is the primary focus of the Another Archery Tweak / Patcher mods.
+| Game Setting Name             | Default Value | Disabled   |
+|-------------------------------|---------------|------------|
+| `fAutoAimMaxDegrees`          | `1.000000`    | `0.000000` |
+| `fAutoAimMaxDistance`         | `1800.000000` | `0.000000` |
+| `fAutoAimScreenPercentage`    | `6.000000`    | `0.000000` |
+| `fAutoAimMaxDegrees3rdPerson` | `2.000000`    | `0.000000` |
+
+
+## Tilt Angle
+You can change the tilt angle values directly by editing `Skyrim.ini` and/or `SkyrimCustom.ini`.  
+I recommend using the following values:
+```ini
+[Combat]
+f1PArrowTiltUpAngle=0.2
+f1PboltTiltUpAngle=0.2
+f3PArrowTiltUpAngle=0.7
+```
+
+## Magnetism
+This refers to the game engine's tendency to make assumptions about where a projectile should impact.  
+Magnetism causes projectiles that would normally miss a target to hit it anyway, and can often cause unintended side-effects like shooting a wooden beam instead of the enemy standing behind it.  
+
+Disabling magnetism is easy, open `Skyrim.ini` and/or `SkyrimCustom.ini` in your preferred text editor and replace/add the following:
+```ini
+[Combat]
+fMagnetismStrafeHeadingMult=0.0
+fMagnetismLookingMult=0.0
+```
+_Note: If you're using the Tilt Angle adjustments already, then your INI should look like this:_
+```ini
+[Combat]
+f1PArrowTiltUpAngle=0.2
+f1PboltTiltUpAngle=0.2
+f3PArrowTiltUpAngle=0.7
+fMagnetismStrafeHeadingMult=0.0
+fMagnetismLookingMult=0.0
+```
+  
