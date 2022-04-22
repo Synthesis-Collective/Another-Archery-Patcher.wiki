@@ -1,7 +1,7 @@
 # Introduction
-So you want to customize your archery physics, but don't want the hassle of patching every single projectile record in the entire game + all mods?
-Well, lucky for you Another Archery Patcher allows you to customize ( nearly ) every setting it uses!
+Designed to meet plug-and-play expectations while remaining fully configurable, AAP is the final answer to Skyrim's buggy archery gameplay.  
 
+Since it uses the Synthesis patcher pipeline, AAP is compatible with _all other mods_.  
 
 # How to Access & Change Settings
 If you're using the repository version, you can access the settings menu through the Synthesis application:  
