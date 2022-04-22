@@ -1,5 +1,5 @@
 # Physics Presets
-These are the Physics Presets section on the [Another Archery Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/41018) page
+These are the physics presets from [Another Archery Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/41018).
 
 ## No Gravity
 Completely removes all gravity from projectiles. For people who want a laser rifle.
