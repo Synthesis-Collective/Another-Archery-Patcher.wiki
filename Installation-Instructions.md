@@ -1,4 +1,3 @@
-# Installation
 There are numerous ways to install Synthesis patchers - AAP actively supports 3 methods, which differ in complexity.  
 
 [Method 1](https://github.com/Synthesis-Collective/Another-Archery-Patcher/wiki/Installation-Instructions#method-1--synth-file-version) is the easiest, and is recommended for most users.  
