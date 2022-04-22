@@ -1,7 +1,7 @@
 # Introduction
-Designed to meet plug-and-play expectations while remaining fully configurable, AAP is the final answer to Skyrim's buggy archery gameplay.  
+So you want to customize your archery physics, but don't want the hassle of patching every single projectile record in the entire game + all mods?
+Well, lucky for you Another Archery Patcher allows you to customize ( nearly ) every setting it uses!
 
-Since it uses the Synthesis patcher pipeline, AAP is compatible with _all other mods_.  
 
 # How to Access & Change Settings
 If you're using the repository version, you can access the settings menu through the Synthesis application:  
@@ -42,12 +42,12 @@ _("Collision course" is relative here, the game engine gets confused by moving t
 You can disable auto-aim with this setting:  
 ![](https://i.imgur.com/1ZVXhXe.png)  
 
-| Game Setting Name             | Default Value | Disabled   |
-|-------------------------------|---------------|------------|
-| `fAutoAimMaxDegrees`          | `1.000000`    | `0.000000` |
-| `fAutoAimMaxDistance`         | `1800.000000` | `0.000000` |
-| `fAutoAimScreenPercentage`    | `6.000000`    | `0.000000` |
-| `fAutoAimMaxDegrees3rdPerson` | `2.000000`    | `0.000000` |
+| Game Setting                  | Default       | Disable Auto-Aim |
+|-------------------------------|---------------|------------------|
+| `fAutoAimMaxDegrees`          | `1.000000`    | `0.000000`       |
+| `fAutoAimMaxDistance`         | `1800.000000` | `0.000000`       |
+| `fAutoAimScreenPercentage`    | `6.000000`    | `0.000000`       |
+| `fAutoAimMaxDegrees3rdPerson` | `2.000000`    | `0.000000`       |
 
 
 ## Tilt Angle
