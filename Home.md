@@ -2,6 +2,8 @@
 So you want to customize your archery physics, but don't want the hassle of patching every single projectile record in the entire game + all mods?
 Well, lucky for you Another Archery Patcher allows you to customize ( nearly ) every setting it uses!
 
+***
+
 # Projectile Physics
 ![](https://i.imgur.com/49AVvYf.png)  
 
