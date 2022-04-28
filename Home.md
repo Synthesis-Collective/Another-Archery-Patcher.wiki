@@ -2,16 +2,6 @@
 So you want to customize your archery physics, but don't want the hassle of patching every single projectile record in the entire game + all mods?
 Well, lucky for you Another Archery Patcher allows you to customize ( nearly ) every setting it uses!
 
-
-# How to Access & Change Settings
-If you're using the repository version, you can access the settings menu through the Synthesis application:  
-![](https://i.imgur.com/UjZgiJV.png)  
-Settings documentation can be found [here](https://github.com/Synthesis-Collective/Another-Archery-Patcher/wiki/Settings-Documentation).
-
-If you're using the external version, or if you prefer editing the `.json` file directly, you can find it here:  
-`<SYNTHESIS_PATH>/Data/Another Archery Patcher/settings.json`
-
-
 # Projectile Physics
 ![](https://i.imgur.com/49AVvYf.png)  
 
@@ -84,3 +74,14 @@ fMagnetismLookingMult=0.0
 - The game engine imposes a limit on how far a projectile can fly while still checking if it has impacted something.  
 - If a projectile exceeds this limit, it will pass through anything it comes into contact with.  
 - This is controlled by the `fVisibleNavmeshMoveDist` Game Setting.
+
+
+# How to Access & Change Settings
+If you're using the repository version, you can access the settings menu through the Synthesis application:  
+![](https://i.imgur.com/UjZgiJV.png)  
+Settings documentation can be found [here](https://github.com/Synthesis-Collective/Another-Archery-Patcher/wiki/Settings-Documentation).
+
+If you're using the external version, or if you prefer editing the `.json` file directly, you can find it here:  
+`<SYNTHESIS_PATH>/Data/Another Archery Patcher/settings.json`
+
+
