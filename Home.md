@@ -85,6 +85,8 @@ f3PArrowTiltUpAngle=0.7
 This will cause arrows to fly **towards** the crosshair, instead of **above** it.  
 If you're used to using the vanilla values *(with auto-aim disabled)*, you will have to aim above where you normally would in order to hit targets at range.
 
+The values themselves are generally set to somewhere between `0.2` - `0.7` depending on your preferences and HUD. If you aren't happy with how fast arrows drop off from the crosshair, increase `f1PArrowTiltUpAngle` & `f3PArrowTiltUpAngle` until you are.
+
 ## Magnetism
 This refers to the game engine's tendency to make assumptions about where it thinks a projectile **should** impact, and is also controlled by the game's INI configs.  
 Magnetism causes projectiles that would have flown past a target to hit it anyway, by teleporting the projectile into the target. This often causes unintended side-effects, like hitting a wooden beam instead of the enemy standing behind it.  
