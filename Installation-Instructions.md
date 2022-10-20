@@ -1,3 +1,13 @@
+
+> ### :warning: Before You Continue :warning:
+> Synthesis is a patching framework API for Bethesda games that replaces the outdated **zPatch**, and it is required to run Another Archery Patcher.  
+>
+> Before you continue reading, follow the **[Synthesis Installation Guide](https://github.com/Mutagen-Modding/Synthesis/wiki/Installation)**.
+> 
+> If you use a mod manager with a virtual filesystem *(such as **Mod Organizer 2** or **Vortex**)*, make sure you run `Synthesis.exe` through it!
+
+# Installation Methods
+
 There are numerous ways to install Synthesis patchers - AAP actively supports 3 methods, which differ in complexity.  
 
 [Method 1](https://github.com/Synthesis-Collective/Another-Archery-Patcher/wiki/Installation-Instructions#method-1--synth-file-version) is the easiest, and is recommended for most users.  
