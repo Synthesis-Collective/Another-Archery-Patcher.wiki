@@ -130,11 +130,13 @@ Type: *object*
 
 - ### **Recovery Chance**  
   *Type: integer*  
+  *Record(s): `iArrowInventoryChance`*
   > The percentage chance that an arrow/bolt will appear in an actors inventory after shooting them.  
   > Default is `33`  
 
 - ### **`fVisibleNavmeshMoveDist`**  
   *Type: float*  
+  *Record(s): `fVisibleNavmeshMoveDist`*
   > The maximum distance from the player before the game engine stops calculating collision for *(in-flight)* projectiles.  
 
 
