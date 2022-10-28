@@ -20,7 +20,7 @@ These INI settings will:
 - Improve collision physics by disabling the magnetism effect for all projectiles
 - Enable deterministic shot trajectories even on moving targets ***when auto-aim is disabled***
 
-*(To learn more about what these INI settings do, see [Tilt Angle](#tilt-angle))*
+*(To learn more about what these INI settings do, see [Tilt Angle](#tilt-angle) & [Magnetism](#magnetism))*
 
 If you're used to vanilla archery, expect a brief adjustment period while you get used to playing without magnetism enabled. You'll find you have to aim much more carefully to hit targets since *close* isn't close enough anymore. In return, you'll be able to guarantee that you can place an arrow or bolt **exactly** where you aimed it.  
 **If you're having difficulty hitting targets at first, find a static archery target and practice your shots a few times to get a feel for it before trying moving targets.**
